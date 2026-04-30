@@ -3,12 +3,22 @@ import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <div style={{ padding: "15px", background: "black" }}>
-      <Link to="/" style={{ color: "white", marginRight: "15px" }}>Dashboard</Link>
-      <Link to="/analyze" style={{ color: "white", marginRight: "15px" }}>Analyze</Link>
-      <Link to="/history" style={{ color: "white", marginRight: "15px" }}>History</Link>
-      <Link to="/about" style={{ color: "white" }}>About</Link>
-    </div>
+    <nav>
+      <ul>
+        <li>
+          <Link to="/">📊 Dashboard</Link>
+        </li>
+        <li>
+          <Link to="/analyze">🔍 Analyze</Link>
+        </li>
+        <li>
+          <Link to="/history">📜 History</Link>
+        </li>
+        <li>
+          <Link to="/about">ℹ️ About</Link>
+        </li>
+      </ul>
+    </nav>
   );
 }
 

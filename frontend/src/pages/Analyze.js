@@ -3,8 +3,8 @@ import FinanceForm from "../components/FinanceForm";
 
 function Analyze() {
   return (
-    <div style={{ padding: "20px" }}>
-      <h2>Analyze Your Finance</h2>
+    <div>
+      <h1>Analyze Your Finance</h1>
       <FinanceForm />
     </div>
   );
